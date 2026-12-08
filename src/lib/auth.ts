@@ -52,12 +52,30 @@ export async function startSession(user: {
     role: user.role,
   });
   const store = await cookies();
+
+  let cookieDomain: string | undefined;
+  try {
+    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
+      ? new URL(process.env.NEXT_PUBLIC_SITE_URL)
+      : null;
+    if (
+      process.env.NODE_ENV === "production" &&
+      siteUrl?.hostname &&
+      siteUrl.hostname !== "localhost"
+    ) {
+      cookieDomain = `.${siteUrl.hostname}`;
+    }
+  } catch {
+    // ignore, cookie stays host-only
+  }
+
   store.set(SESSION_COOKIE, token, {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
     sameSite: "lax",
     path: "/",
     maxAge: SESSION_MAX_AGE,
+    ...(cookieDomain ? { domain: cookieDomain } : {}),
   });
 }
 
