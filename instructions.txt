@@ -1,0 +1,882 @@
+# PLANET SYNERGY HOMES
+## Complete Website & Digital Platform Development Brief
+
+### 1. PROJECT OVERVIEW
+
+Build a premium, modern, responsive corporate website for **Planet Synergy Homes**.
+
+Official domain: **planetsynergy.ng**
+
+The company operates across two major business divisions:
+
+1. International Trade & Export Services.
+2. Real Estate & Property Development.
+
+This is not a small real estate agency website or a generic export consultancy website.
+
+The objective is to establish Planet Synergy Homes as a credible, professional company operating across international trade, property acquisition, real estate development and investment.
+
+The website must communicate trust, professionalism, capability and opportunity.
+
+It must also function as a lead-generation platform where prospective customers can explore services, discover properties, enquire about export assistance and contact the company.
+
+### 2. BRAND IDENTITY
+
+Company name: Planet Synergy Homes.
+
+Proposed brand tagline:
+
+"Building Opportunities. Creating Possibilities."
+
+Business descriptor:
+
+"International Trade • Real Estate • Development"
+
+Use the supplied Planet Synergy Homes logo as the primary brand identity.
+
+Place the logo in:
+- Website navigation.
+- Footer.
+- Contact sections where appropriate.
+- Favicon/application icon where suitable.
+
+The logo should be properly integrated without distortion.
+
+#### Brand personality
+
+The brand should communicate:
+- Trustworthiness.
+- Professionalism.
+- International outlook.
+- Stability.
+- Excellence.
+- Growth.
+- Ambition.
+
+#### Visual direction
+
+Use a premium corporate visual language.
+
+Suggested colours:
+- Primary Royal Blue: #0646A8
+- Deep Navy: #071B3A
+- Accent Gold: #F2A900
+- White: #FFFFFF
+- Light Background: #F5F7FA
+- Neutral Text: #374151
+
+Use these as an initial design direction and derive complementary colours where necessary.
+
+The website should feel like an established property development and international business organisation.
+
+Avoid:
+- Generic AI-generated website layouts.
+- Excessive gradients.
+- Unnecessary animations.
+- Overcrowded sections.
+- Cartoon illustrations.
+- Cheap-looking stock imagery.
+- Excessive rounded cards.
+- Generic real estate templates.
+
+Use high-quality photography featuring:
+- Modern residential developments.
+- Contemporary architectural buildings.
+- International trade and logistics.
+- Professional business environments.
+- Nigerian and African real estate developments.
+
+Use realistic, relevant imagery. Do not present fictional developments as actual Planet Synergy projects.
+
+### 3. TECHNOLOGY STACK
+
+Use the following technology stack:
+
+Frontend and application:
+- Next.js (App Router).
+- TypeScript.
+- Tailwind CSS.
+- Modern reusable React components.
+
+Database:
+- Neon-hosted PostgreSQL.
+
+ORM:
+- Drizzle ORM or another suitable PostgreSQL-compatible ORM.
+
+Authentication:
+- Secure authentication for administrative users.
+
+Forms:
+- Server-side validation.
+- Secure API endpoints.
+- Spam protection.
+
+Deployment:
+- Vercel-compatible.
+- Custom domain planetsynergy.ng.
+
+Architecture must be clean, modular, maintainable and scalable.
+
+IMPORTANT:
+Do not use MongoDB.
+Do not use local JSON files as the permanent database.
+Do not hardcode business information that should be configurable.
+Do not expose secret credentials in frontend code.
+
+Use environment variables for all credentials and external integrations.
+
+### 4. WEBSITE STRUCTURE
+
+Create the following main navigation:
+
+- Home
+- About Us
+- Export Services
+- Real Estate
+- Our Projects
+- Insights
+- Contact Us
+
+Include a prominent CTA button:
+
+"Get Started" or "Make an Enquiry".
+
+The navigation must work properly on desktop and mobile.
+
+---
+
+# 5. HOMEPAGE
+
+The homepage should immediately communicate what Planet Synergy does.
+
+#### Section 1: Hero
+
+Create a visually impressive hero section.
+
+Suggested headline:
+
+"Building Opportunities. Creating Possibilities."
+
+Supporting text:
+
+"From international trade and export services to property acquisition and real estate development, Planet Synergy Homes connects people and businesses with opportunities for growth."
+
+Primary CTA:
+Explore Our Services
+
+Secondary CTA:
+Contact Us
+
+Use a high-quality architectural or corporate background image.
+
+The headline must be readable and visually prominent.
+
+#### Section 2: Company Introduction
+
+Heading:
+
+"Opportunities Across Borders. Foundations for the Future."
+
+Introduce Planet Synergy Homes as a company operating across international trade and real estate.
+
+Explain the company's commitment to helping individuals and businesses access opportunities through export assistance, property acquisition and development.
+
+#### Section 3: Our Business Divisions
+
+Display two prominent business divisions.
+
+DIVISION ONE:
+
+International Trade & Export Services
+
+Description:
+
+"We support individuals and businesses navigating the requirements of international trade, from export registration and documentation to relevant certifications and export advisory."
+
+CTA: Explore Export Services.
+
+DIVISION TWO:
+
+Real Estate & Property Development
+
+Description:
+
+"From property acquisition and sales to residential estate development, we create and facilitate opportunities for individuals and investors seeking to own, develop and invest in real estate."
+
+CTA: Explore Real Estate.
+
+Use distinct but consistent visual presentations.
+
+#### Section 4: Featured Developments
+
+Showcase selected property developments.
+
+Each project should support:
+- Project name.
+- Location.
+- Project description.
+- Development status.
+- Available property types.
+- Project photographs.
+- Enquiry CTA.
+
+Only display actual projects entered by the company.
+
+If no projects have been added, use a well-designed placeholder state rather than inventing projects.
+
+#### Section 5: Why Choose Planet Synergy?
+
+Highlight:
+- Professional service.
+- Client-focused approach.
+- Attention to regulatory requirements.
+- Property development experience.
+- Transparent communication.
+- Commitment to delivering opportunities.
+
+Do not invent awards, years of experience, certifications or client numbers.
+
+#### Section 6: How We Work
+
+Present a simple process:
+
+1. Discover: Understand the client's needs.
+2. Explore: Identify suitable services and opportunities.
+3. Engage: Provide guidance and facilitate the required process.
+4. Progress: Support the client through the next steps.
+
+#### Section 7: Latest Insights
+
+Display recent articles relating to:
+- Export opportunities.
+- Export documentation.
+- International trade.
+- Real estate investment.
+- Property acquisition.
+- Estate development.
+
+#### Section 8: Final CTA
+
+Headline:
+
+"Let's Build Your Next Opportunity."
+
+Supporting text:
+
+"Whether you're exploring international trade or looking for your next property opportunity, we're ready to hear from you."
+
+CTA: Talk to Our Team.
+
+---
+
+# 6. EXPORT SERVICES
+
+Create a dedicated, comprehensive export services page.
+
+This division should explain what export licensing involves and how Planet Synergy assists clients.
+
+The website must distinguish between facilitating applications and being the government authority that issues certificates.
+
+### Export services to showcase
+
+1. Exporter's Certificate Assistance.
+2. Export Registration and Documentation.
+3. Product-Specific Certification Assistance.
+4. Export Compliance Guidance.
+5. Export Advisory.
+6. Export Preparation and Logistics Guidance.
+
+### Exporter's Certificate
+
+Explain that Nigerian exporters generally need registration with the Nigerian Export Promotion Council (NEPC).
+
+Describe how Planet Synergy assists clients with:
+- Understanding registration requirements.
+- Preparing application documents.
+- Organising required business information.
+- Application submission and processing assistance.
+- Following up on applications.
+
+Make it clear that NEPC is responsible for issuing its Exporter's Certificate.
+
+### Product Certifications
+
+Explain that different products may require additional regulatory approvals.
+
+Include examples:
+
+- Agricultural produce: relevant Nigerian Agricultural Quarantine Service requirements.
+- Processed food: applicable NAFDAC requirements.
+- Animal products: relevant veterinary requirements.
+- Regulated manufactured products: applicable standards and certifications.
+
+Do not suggest every product requires every certificate.
+
+### Export Documentation
+
+Explain common export documents, including:
+- Commercial Invoice.
+- Packing List.
+- Certificate of Origin.
+- Nigeria Export Proceeds (NXP) Form.
+- Phytosanitary Certificate where applicable.
+- Bill of Lading or Air Waybill.
+
+Explain that documentation varies depending on the product, destination and transaction.
+
+### Export Assistance Process
+
+Create a visual step-by-step explanation:
+
+1. Initial Consultation.
+2. Business and Product Assessment.
+3. Requirements Identification.
+4. Document Preparation.
+5. Application and Processing.
+6. Follow-up and Client Updates.
+
+Do not promise guaranteed government approvals or fixed processing times.
+
+### Export Enquiry Form
+
+Create a dedicated export enquiry form.
+
+Fields:
+- Full Name.
+- Business Name.
+- Email Address.
+- Phone Number.
+- Product Intended for Export.
+- Destination Country.
+- Existing NEPC Registration? (Yes/No/Not Sure).
+- Additional Information.
+
+Submit the enquiry to the database.
+
+Display a clear success message after submission.
+
+---
+
+# 7. REAL ESTATE
+
+This is a major business division.
+
+IMPORTANT: Planet Synergy Homes focuses on buying, selling and developing properties. Do not position the company as a rental or property-letting agency.
+
+The real estate section should communicate the company's involvement in property ownership, acquisition, sales, investment and development.
+
+### Services to showcase
+
+#### A. Land Acquisition & Sales
+
+- Residential land.
+- Commercial land.
+- Investment land.
+- Available plots within developments.
+
+#### B. Property Sales
+
+- Residential houses.
+- Apartments.
+- Completed buildings.
+- Commercial properties.
+- Investment properties.
+
+#### C. Estate Development
+
+Showcase Planet Synergy's estate development activities.
+
+Support:
+- Upcoming developments.
+- Ongoing developments.
+- Completed estates.
+- Available plots.
+- Available houses.
+- Development photographs.
+- Estate features and infrastructure.
+
+#### D. Property Development
+
+Explain the company's involvement in property development, from planning and development through construction and sales, where applicable.
+
+#### E. Real Estate Investment
+
+Showcase suitable property investment opportunities.
+
+Avoid guaranteeing returns or making unsupported financial promises.
+
+### Property Listings
+
+Create a proper property listing system.
+
+Each property should have:
+
+- Property title.
+- Property type.
+- Location.
+- Price.
+- Description.
+- High-quality images.
+- Features.
+- Availability status.
+- Enquiry button.
+
+Property types:
+- Land.
+- Residential Houses.
+- Apartments.
+- Commercial Properties.
+- Estate Plots.
+
+Property statuses:
+- Available.
+- Under Offer.
+- Sold.
+- Unavailable.
+
+No rental listings.
+
+### Property Details Page
+
+Each property should have its own dedicated URL.
+
+Include:
+- Image gallery.
+- Property overview.
+- Description.
+- Location.
+- Price.
+- Features.
+- Related properties.
+- Enquiry CTA.
+
+Add an enquiry form that automatically identifies the property being queried.
+
+---
+
+# 8. OUR PROJECTS
+
+Create a dedicated projects section.
+
+This is especially important for estate development.
+
+Each development should have a project profile.
+
+Project fields:
+- Project name.
+- Location.
+- Overview.
+- Project description.
+- Development status.
+- Project gallery.
+- Available property types.
+- Facilities and infrastructure.
+- Enquiry information.
+
+Development statuses:
+- Upcoming.
+- In Progress.
+- Completed.
+
+Create an attractive project gallery.
+
+The company should be able to add new projects without requiring code changes.
+
+---
+
+# 9. ABOUT US
+
+Create a comprehensive corporate About page.
+
+Sections:
+
+- Company Introduction.
+- Who We Are.
+- Our Mission.
+- Our Vision.
+- Our Values.
+- Our Business Divisions.
+- Our Approach.
+
+Use professional corporate writing.
+
+Do not invent the company's founding year, leadership, certifications, operational history or achievements.
+
+Where information is unavailable, make it configurable through the administrative dashboard.
+
+---
+
+# 10. CONTACT US
+
+Create a professional contact page.
+
+Include:
+- Contact form.
+- Phone number.
+- Email address.
+- Office address.
+- WhatsApp contact button.
+- Business enquiry categories.
+
+Contact form fields:
+- Full Name.
+- Email.
+- Phone Number.
+- Enquiry Type.
+- Message.
+
+Enquiry types:
+- Export Services.
+- Property Purchase.
+- Land Acquisition.
+- Estate Development.
+- General Enquiry.
+
+Use configurable contact information.
+
+Do not invent phone numbers, addresses or email addresses.
+
+---
+
+# 11. ADMINISTRATIVE DASHBOARD
+
+This is an important part of the project.
+
+Build a secure administrative dashboard accessible through a protected route.
+
+Suggested route:
+
+/admin
+
+The dashboard should allow authorised staff to manage the website without needing a developer for routine updates.
+
+### Dashboard Overview
+
+Display:
+- Total enquiries.
+- New enquiries.
+- Export enquiries.
+- Real estate enquiries.
+- Total properties.
+- Active projects.
+- Recent activity.
+
+### Property Management
+
+Administrators should be able to:
+- Add properties.
+- Edit properties.
+- Delete properties.
+- Upload multiple photographs.
+- Update prices.
+- Change availability status.
+- Publish and unpublish listings.
+
+### Project Management
+
+Administrators should be able to:
+- Create developments.
+- Edit project information.
+- Upload project photographs.
+- Update development status.
+- Manage available plots and houses.
+- Publish and unpublish projects.
+
+### Enquiry Management
+
+Create an enquiry management system.
+
+Administrators should be able to:
+- View enquiries.
+- Filter by category.
+- View full enquiry details.
+- Update enquiry status.
+- Add internal notes.
+- Track follow-ups.
+
+Enquiry statuses:
+- New.
+- Contacted.
+- In Progress.
+- Completed.
+- Closed.
+
+### Content Management
+
+Allow administrators to manage:
+- Homepage content.
+- About page content.
+- Services.
+- Insights/articles.
+- Contact information.
+- SEO metadata.
+
+### Admin Security
+
+Implement:
+- Secure authentication.
+- Protected routes.
+- Password hashing.
+- Server-side authorisation.
+- Input validation.
+- Rate limiting where appropriate.
+
+Do not expose administrative operations to unauthenticated users.
+
+---
+
+# 12. DATABASE DESIGN
+
+Use Neon PostgreSQL.
+
+Create a properly structured relational database.
+
+Suggested entities:
+
+- users
+- admin_roles
+- enquiries
+- properties
+- property_images
+- projects
+- project_images
+- services
+- articles
+- site_settings
+- activity_logs
+
+Use appropriate:
+- Foreign keys.
+- Indexes.
+- Timestamps.
+- Unique constraints.
+- Database migrations.
+
+Enquiries must be stored permanently and remain accessible through the dashboard.
+
+Use a scalable structure that can accommodate additional business divisions and services later.
+
+---
+
+# 13. EMAIL AND NOTIFICATIONS
+
+Prepare the application for transactional email integration.
+
+When a visitor submits an enquiry:
+
+1. Save the enquiry to PostgreSQL.
+2. Notify the company's configured email address.
+3. Optionally send a confirmation email to the visitor.
+4. Make the enquiry visible in the dashboard.
+
+Use a configurable email provider.
+
+Do not hardcode API keys.
+
+If email credentials are unavailable during development, ensure the application still saves enquiries and displays appropriate success messages.
+
+---
+
+# 14. WHATSAPP INTEGRATION
+
+Add configurable WhatsApp contact buttons.
+
+Use WhatsApp deep links with prefilled messages.
+
+Examples:
+
+Export:
+
+"Hello Planet Synergy Homes, I would like to enquire about your export services."
+
+Real Estate:
+
+"Hello Planet Synergy Homes, I am interested in your real estate opportunities."
+
+Property-specific enquiries should include the relevant property name.
+
+The WhatsApp number must be configurable through site settings.
+
+---
+
+# 15. SEO AND PERFORMANCE
+
+The website must be properly optimised for search engines.
+
+Domain: planetsynergy.ng
+
+Implement:
+- Unique page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- XML sitemap.
+- Robots.txt.
+- Canonical URLs.
+- Structured data where appropriate.
+- Optimised images.
+- Descriptive image alt text.
+- Semantic HTML.
+- Internal linking.
+
+Target relevant search intent around:
+- Export services in Nigeria.
+- NEPC export registration assistance.
+- Export documentation.
+- Property sales in Nigeria.
+- Land acquisition.
+- Real estate development.
+- Estate development.
+
+Do not keyword-stuff.
+
+Ensure excellent performance on mobile networks.
+
+Use responsive images and lazy loading where appropriate.
+
+---
+
+# 16. RESPONSIVE DESIGN
+
+The website must work excellently on:
+
+- Mobile phones.
+- Tablets.
+- Laptops.
+- Desktop computers.
+
+Mobile experience is particularly important.
+
+Use:
+- Responsive navigation.
+- Touch-friendly controls.
+- Readable typography.
+- Proper image scaling.
+- Optimised forms.
+- Fast-loading sections.
+
+Do not simply shrink the desktop layout.
+
+Design mobile experiences intentionally.
+
+---
+
+# 17. IMPORTANT DESIGN REQUIREMENTS
+
+The finished website must look like a premium corporate organisation.
+
+Use:
+- Strong typography.
+- Beautiful spacing.
+- Large, impactful photography.
+- Consistent visual hierarchy.
+- Elegant transitions.
+- Subtle animations.
+- Well-designed buttons.
+- Professional footer.
+- Consistent brand colours.
+
+Use meaningful imagery rather than filling every section with cards.
+
+The homepage should be visually impressive without becoming unnecessarily complicated.
+
+Make the experience feel trustworthy and established.
+
+---
+
+# 18. DEVELOPMENT APPROACH
+
+Do not attempt to build everything as one enormous component.
+
+Work in logical phases.
+
+PHASE 1:
+- Project setup.
+- Design system.
+- Global layout.
+- Navigation.
+- Footer.
+- Homepage.
+
+PHASE 2:
+- About page.
+- Export services.
+- Real estate.
+- Projects.
+- Contact.
+
+PHASE 3:
+- PostgreSQL database.
+- Authentication.
+- Administrative dashboard.
+- Property management.
+- Project management.
+- Enquiry management.
+
+PHASE 4:
+- Email integration.
+- WhatsApp integration.
+- SEO.
+- Performance optimisation.
+- Security review.
+
+PHASE 5:
+- Testing.
+- Bug fixing.
+- Responsive checks.
+- Production readiness.
+
+Do not leave important sections as non-functional mockups.
+
+Forms must work.
+
+Database operations must work.
+
+Admin authentication must work.
+
+Property and project management must work.
+
+Use realistic placeholder content only where actual company information has not yet been supplied. Clearly distinguish placeholders from verified company information.
+
+---
+
+# 19. DEPLOYMENT
+
+Prepare the application for production deployment.
+
+Target:
+- Domain: planetsynergy.ng
+- Hosting: Vercel.
+- Database: Neon PostgreSQL.
+
+Provide:
+- Environment variable documentation.
+- Database migration instructions.
+- Deployment instructions.
+- Initial admin account setup instructions.
+- Production build verification.
+
+Do not assume DNS settings or modify domain configuration without authorisation.
+
+Ensure the application can be deployed to the production domain when ready.
+
+---
+
+# 20. FINAL EXPECTATION
+
+The finished result should be a complete, premium corporate digital platform for Planet Synergy Homes.
+
+It must successfully communicate two major business divisions:
+
+1. INTERNATIONAL TRADE & EXPORT SERVICES.
+2. REAL ESTATE & PROPERTY DEVELOPMENT.
+
+It must help prospective clients understand the company's services, explore property opportunities, view estate developments and submit enquiries.
+
+It must give the company's staff the ability to manage properties, developments, content and enquiries through a secure administrative dashboard.
+
+Build this as a serious, maintainable business platform, not a disposable demonstration website.
+
+Prioritise quality, clarity, usability, credibility and scalability.
+
+Before considering the project complete, test every navigation link, form, database operation, authentication flow and administrative function.

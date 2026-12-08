@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">Planet Synergy Homes</title>
+  <desc id="desc">A blue globe wrapped by a gold orbital ring, integrated with a modern skyline and house roof, beside the Planet Synergy Homes wordmark.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38A5FF"/><stop offset=".52" stop-color="#0874DE"/><stop offset="1" stop-color="#073B91"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC34D"/><stop offset="1" stop-color="#E58A00"/></linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173D78"/><stop offset="1" stop-color="#071F49"/></linearGradient>
+    <clipPath id="globeClip"><circle cx="270" cy="240" r="150"/></clipPath>
+  </defs>
+  <!-- Symbol -->
+  <g transform="translate(35 20)">
+    <circle cx="270" cy="240" r="150" fill="url(#blue)"/>
+    <g clip-path="url(#globeClip)" fill="#EAF5FF" opacity=".97">
+      <!-- simplified continents -->
+      <path d="M180 118l30-22 31 8 12 20-13 17 8 17-19 18-8 29-25 4-12-20-22-9-8-29 15-18z"/>
+      <path d="M245 215l26 7 22 24-5 34-19 31-8 43-20 30-17-22 4-36-17-32 5-34z"/>
+      <path d="M305 112l32-17 43 9 27 23-8 22-29 6-14 20-29-8-18-23-23-8z"/>
+      <path d="M339 204l34-10 35 18 18 33-15 24-32-2-19-18-22-8z"/>
+      <path d="M390 286l20 5 14 23-12 19-21-8-8-20z"/>
+      <path d="M160 255l18 4 9 19-12 17-18-8z"/>
+    </g>
+    <circle cx="270" cy="240" r="150" fill="none" stroke="#B8DFFF" stroke-width="5"/>
+    <!-- orbit -->
+    <path d="M82 348C178 300 350 176 469 107c43-25 80-20 94-1 19 26-10 68-53 104" fill="none" stroke="url(#gold)" stroke-width="25" stroke-linecap="round"/>
+    <path d="M74 356C184 316 371 182 488 119" fill="none" stroke="#FFD77D" stroke-width="4" opacity=".85"/>
+    <!-- architecture / skyline -->
+    <path d="M60 535L270 385l208 150H60z" fill="url(#navy)" stroke="#0A3678" stroke-width="5"/>
+    <path d="M78 535L270 399l190 136" fill="none" stroke="#4D8FD9" stroke-width="7"/>
+    <path d="M340 535V295l61-43v283z" fill="#0B4CA8" stroke="#073678" stroke-width="5"/>
+    <path d="M402 535V333l53 34v168z" fill="#0A3678" stroke="#062B66" stroke-width="5"/>
+    <path d="M287 535V365l53-40v210z" fill="#1269C9" stroke="#073678" stroke-width="5"/>
+    <path d="M45 552Q260 480 492 552" fill="none" stroke="#0A3678" stroke-width="12" stroke-linecap="round"/>
+    <!-- home window -->
+    <rect x="202" y="475" width="48" height="48" rx="2" fill="url(#gold)"/>
+    <path d="M226 475v48M202 499h48" stroke="#FFF1C9" stroke-width="4"/>
+  </g>
+  <!-- Wordmark -->
+  <g font-family="Montserrat, Poppins, Arial, sans-serif" font-weight="750">
+    <text x="620" y="265" font-size="112" fill="#102B55" letter-spacing="-3">Planet</text>
+    <text x="620" y="390" font-size="112" fill="#102B55" letter-spacing="-3">Synergy</text>
+    <text x="620" y="505" font-size="105" fill="#0874DE" letter-spacing="-2">Homes</text>
+  </g>
+  <path d="M620 555H1500" stroke="#E7EDF5" stroke-width="3"/>
+  <text x="620" y="610" font-family="Montserrat, Arial, sans-serif" font-size="34" font-style="italic" font-weight="600" fill="#18345E">Building Opportunities. Creating Possibilities.</text>
+  <g font-family="Montserrat, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="5" fill="#536782">
+    <text x="620" y="665">INTERNATIONAL TRADE</text>
+    <circle cx="1000" cy="657" r="6" fill="#E99A16"/>
+    <text x="1025" y="665">REAL ESTATE</text>
+    <circle cx="1258" cy="657" r="6" fill="#E99A16"/>
+    <text x="1283" y="665">DEVELOPMENT</text>
+  </g>
+</svg>

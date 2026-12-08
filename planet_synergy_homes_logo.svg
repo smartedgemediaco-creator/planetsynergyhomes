@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+  <title id="title">Planet Synergy logo</title>
+  <desc id="desc">A timeless corporate identity with a forest-green PS monogram, subtle gold accent, and Planet Synergy wordmark.</desc>
+  <rect width="1400" height="520" fill="#FFFFFF"/>
+  <!-- Monogram: architectural P with a land-inspired S -->
+  <g transform="translate(92 92)">
+    <path d="M42 18 H205 C276 18 322 63 322 130 C322 197 276 242 205 242 H122 V330 H42 Z
+             M122 91 V169 H201 C226 169 241 155 241 130 C241 105 226 91 201 91 Z"
+          fill="#075B3B" fill-rule="evenodd"/>
+    <path d="M287 253 C258 224 219 216 180 229 C145 241 128 270 142 297
+             C157 325 203 326 232 339 C260 351 267 375 247 394
+             C224 416 177 412 143 389"
+          fill="none" stroke="#C9A227" stroke-width="22" stroke-linecap="round"/>
+    <path d="M54 382 H307" fill="none" stroke="#075B3B" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <!-- Divider -->
+  <line x1="470" y1="112" x2="470" y2="408" stroke="#C9A227" stroke-width="3"/>
+  <!-- Wordmark -->
+  <text x="530" y="245" font-family="Montserrat, Arial, Helvetica, sans-serif" font-size="104" font-weight="700" letter-spacing="-3" fill="#075B3B">Planet</text>
+  <text x="530" y="350" font-family="Montserrat, Arial, Helvetica, sans-serif" font-size="104" font-weight="700" letter-spacing="-3" fill="#252B2A">Synergy</text>
+  <text x="535" y="416" font-family="Montserrat, Arial, Helvetica, sans-serif" font-size="25" font-weight="600" letter-spacing="3.2" fill="#075B3B">REAL ESTATE  •  LAND DEVELOPMENT  •  EXPORT</text>
+  <path d="M535 450 H1290" stroke="#C9A227" stroke-width="4"/>
+</svg>
